@@ -175,8 +175,8 @@ async def ask_groq_async(system_prompt, user_prompt):
                 system_prompt,
                 user_prompt
             ),
-            timeout=4
-        )
+            timeout=20
+        
 
     except Exception as error:
 
