@@ -166,9 +166,7 @@ def ask_groq(system_prompt, user_prompt):
 
 
 async def ask_groq_async(system_prompt, user_prompt):
-
     try:
-
         return await asyncio.wait_for(
             asyncio.to_thread(
                 ask_groq,
@@ -176,12 +174,12 @@ async def ask_groq_async(system_prompt, user_prompt):
                 user_prompt
             ),
             timeout=20
-        
+        )
 
     except Exception as error:
-
         print("AI request failed:", error)
         return None
+
 
 
 # ==========================================
