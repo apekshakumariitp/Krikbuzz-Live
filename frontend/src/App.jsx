@@ -15,7 +15,7 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const API = "http://127.0.0.1:8000";
+const API = "https://krikbuzz-live-2-hbk5.onrender.com";
 
 function App() {
   const [balls, setBalls] = useState([]);
@@ -157,7 +157,7 @@ function App() {
       if (disposed) return;
 
       socket = new WebSocket(
-        `ws://127.0.0.1:8000/ws?matchId=demo&since=${lastSeq.current}`
+        `wss://krikbuzz-live-2-hbk5.onrender.com/ws?matchId=demo&since=${lastSeq.current}`
       );
 
       socket.onopen = () => {
